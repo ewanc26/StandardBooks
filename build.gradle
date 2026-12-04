@@ -32,7 +32,7 @@ dependencies {
     implementation 'io.github.kikin81.atproto:models:9.7.1'
     implementation 'io.github.kikin81.atproto:oauth:9.7.1'
     implementation 'io.ktor:ktor-server-core:3.1.2'
-    implementation 'io.ktor:ktor-server-netty:3.1.2'
+    implementation 'io.ktor:ktor-server-netty:3.6.1'
     implementation 'io.ktor:ktor-client-core:3.1.2'
     implementation 'io.ktor:ktor-client-cio:3.1.2'
     implementation 'io.ktor:ktor-client-content-negotiation:3.1.2'
