@@ -12,6 +12,7 @@ import uk.ewancroft.standardbooks.book.BookConverter
 import uk.ewancroft.standardbooks.book.BookRenderer
 import uk.ewancroft.standardbooks.command.StandardBooksCommand
 import uk.ewancroft.standardbooks.config.PluginConfig
+import uk.ewancroft.standardbooks.support.SupportNotice
 import uk.ewancroft.standardbooks.gui.BrowseGui
 import uk.ewancroft.standardbooks.listener.BookListener
 import uk.ewancroft.standardbooks.message.Messages
@@ -57,6 +58,7 @@ class StandardBooksPlugin : JavaPlugin() {
         config = PluginConfig.from(this)
         messages = Messages(this)
         messages.load()
+        SupportNotice.maybeLog(dataFolder, { logger.info(it) })
 
         if (!config.enabled) {
             logger.info("StandardBooks is disabled in config.")
