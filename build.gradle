@@ -28,7 +28,7 @@ dependencies {
     implementation 'org.jetbrains.kotlin:kotlin-stdlib-jdk8:2.4.21'
     implementation 'org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0'
     implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0'
-    implementation 'io.github.kikin81.atproto:runtime:9.7.1'
+    implementation 'io.github.kikin81.atproto:runtime:10.5.0'
     implementation 'io.github.kikin81.atproto:models:9.7.1'
     implementation 'io.github.kikin81.atproto:oauth:9.7.1'
     implementation 'io.ktor:ktor-server-core:3.6.2'
