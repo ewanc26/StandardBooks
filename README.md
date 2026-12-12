@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="docs/logo.svg" alt="StandardBooks" width="160">
+</p>
+
+<p align="center">
   <a href="https://github.com/ewanc26/StandardBooks/actions/workflows/ci.yml"><img src="https://github.com/ewanc26/StandardBooks/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/sponsors/ewanc26"><img src="https://img.shields.io/github/sponsors/ewanc26?logo=githubsponsors&logoColor=white&label=sponsors" alt="Sponsor"></a>
 </p>
