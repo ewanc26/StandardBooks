@@ -30,7 +30,7 @@ dependencies {
     implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0'
     implementation 'io.github.kikin81.atproto:runtime:10.6.1'
     implementation 'io.github.kikin81.atproto:models:9.7.1'
-    implementation 'io.github.kikin81.atproto:oauth:9.7.1'
+    implementation 'io.github.kikin81.atproto:oauth:10.8.0'
     implementation 'io.ktor:ktor-server-core:3.6.2'
     implementation 'io.ktor:ktor-server-netty:3.6.2'
     implementation 'io.ktor:ktor-client-core:3.1.2'
