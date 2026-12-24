@@ -90,10 +90,8 @@ class StandardBooksCommand(
                 val identity = plugin.authManager.resolveIdentity(handle)
                 val auth = plugin.authManager.beginAuthorization(identity)
 
-                // Register callback expectation
                 val callbackDeferred = plugin.oauthServer.expectCallback(auth.state)
 
-                // Send auth URL to player
                 withContext(plugin.serverDispatcher) {
                     player.sendMessage(plugin.messages.get(
                         "login.prompt",
@@ -101,7 +99,6 @@ class StandardBooksCommand(
                     ))
                 }
 
-                // Wait for callback (with timeout)
                 val callback = withTimeoutOrNull(300_000L) { callbackDeferred.await() }
                 if (callback == null) {
                     plugin.oauthServer.cancelCallback(auth.state)
