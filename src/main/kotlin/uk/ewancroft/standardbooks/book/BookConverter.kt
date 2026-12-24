@@ -103,7 +103,6 @@ class BookConverter(private val config: PluginConfig) {
         // Fall back to textContent
         val text = document.textContent ?: return listOf(document.title)
 
-        // Try splitting by the delimiter
         val delimiter = "\n\n---\n\n"
         if (text.contains(delimiter)) {
             return text.split(delimiter)

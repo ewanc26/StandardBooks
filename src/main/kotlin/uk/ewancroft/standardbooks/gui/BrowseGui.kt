@@ -36,7 +36,6 @@ class BrowseGui(
         val size = 54
         val inventory = Bukkit.createInventory(holder, size, title)
 
-        // Fill book slots
         for ((index, entry) in page.entries.withIndex()) {
             val renderer = BookRenderer(config)
             val item = renderer.renderBookItem(entry)

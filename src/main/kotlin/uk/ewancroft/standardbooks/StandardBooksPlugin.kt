@@ -88,7 +88,6 @@ class StandardBooksPlugin : JavaPlugin() {
         bookListener = BookListener(this)
         server.pluginManager.registerEvents(bookListener!!, this)
 
-        // PlaceholderAPI (optional)
         if (config.bstatsEnabled) {
             if (BSTATS_PLUGIN_ID == 0) {
                 // Not registered yet: skip rather than report under an unowned ID.
