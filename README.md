@@ -137,7 +137,6 @@ Output: `build/libs/StandardBooks-0.1.0.jar`
 
 - Kotlin 2.3.21
 - PaperMC API 26.1.2
-- atproto-kotlin SDK (runtime, models, oauth)
 - Ktor 3.1.2 (embedded OAuth callback server)
 - kotlinx.serialization 1.7.3
 - Shadow plugin for shaded JAR
